@@ -3,137 +3,93 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Improving DaSalon's visual design and usability – Panji Dwi</title>
-<meta name="description" content="Case study: redesigning the DaSalon salon management product.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<title>DaSalon – appointment and business management for salons – Panji Dwi</title>
+<meta name="description" content="Case study: DaSalon – appointment and business management for salons">
+<meta property="og:title" content="DaSalon – appointment and business management for salons – Panji Dwi">
+<meta property="og:description" content="Case study: DaSalon – appointment and business management for salons">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b1430">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b1430'/%3E%3Ctext x='16' y='22' font-family='Arial,sans-serif' font-size='18' font-weight='700' text-anchor='middle' fill='%23f6acdd'%3EP%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<script>(function(d){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.classList.add('js');setTimeout(function(){if(!window.__site)d.classList.remove('js')},3000)})(document.documentElement)</script>
 </head>
 <body>
+<div class="wipe" aria-hidden="true"></div>
+<div class="bar" data-bar><a href="index.html" data-t>Back to Home</a><p><a href="jib.html" data-t>Prev</a><a href="altezza.html" data-t>Next</a></p></div>
 <div class="page">
-
-<header class="nav"><a class="logo" href="index.html">PANJI_DWI.</a><nav class="links"><a href="index.html">All projects</a><span>/</span><a href="ecomiq.html">Prev</a><span>/</span><a href="ecomiq.html">Next</a></nav></header>
-
-<main class="case">
-<aside class="hero-info"><div class="stack"><div><img class="logoimg" src="images/dasalon-logo.webp" alt="DaSalon logo" width="89" height="14"><h1>Improving DaSalon's visual design and usability</h1></div>
-<div class="meta"><p class="label">Role</p><p class="val">Senior Product Designer</p></div>
-<div class="meta"><p class="label">Timeline</p><p class="val">4 Months [2024]</p></div>
-<div class="meta"><p class="label">Industry</p><p class="val">Beauty, Business management</p></div>
-<div class="meta"><p class="label">Skills</p><ul class="skills"><li>UX audit &amp; Research</li><li>Visual Design</li><li>Interaction design</li></ul></div></div><a class="btn" href="https://www.dasalon.com/" target="_blank" rel="noopener">Visit website</a></aside>
-<div class="content">
-<div class="hero-media"><div class="showcase" style="--ar:1084/832">
-<img src="images/dasalon-01-1.webp" alt="DaSalon – overview" width="805" height="1238" style="--l:0.3690%;--t:0.4808%;--w:49.4465%;--h:99.0385%">
-<img src="images/dasalon-01-2.webp" alt="DaSalon – overview" width="805" height="616" style="--l:50.1845%;--t:0.4808%;--w:49.4465%;--h:49.2788%">
-<img src="images/dasalon-01-3.webp" alt="DaSalon – overview" width="805" height="616" style="--l:50.1845%;--t:50.2404%;--w:49.4465%;--h:49.2788%">
-</div></div>
-<section class="sec"><h2 class="label">Project Background</h2>
-<p>DaSalon wanted to revamp its existing product and add new features, to improve usability and refresh its visual design. They also planned to expand with two new platforms: DaSalon Market, which helps vendors sell products to salons, and DaSalon Connect, which connects beauty talent with jobs. As a senior product designer, I worked on the revamp of the existing product with one other designer. I was responsible for strategy, visual exploration, and research.</p></section>
-<section class="sec"><h2 class="label">The Challenge</h2>
-<div class="row"><p><strong>Tight time constraint</strong></p><p>The product owner and lead developer wanted the redesign completed in four months. Given the number of requirements, it was a tight schedule.</p></div>
-<div class="row"><p><strong>Balancing complexity and simplicity</strong></p><p>The users of this app are salon workers who usually track appointments manually, in a book or a basic text editor. The product owner emphasized that every feature needs to be accessible to users with different levels of tech literacy.</p></div>
-<div class="row"><p><strong>Wide range of app capabilities</strong></p><p>DaSalon wants to cover everything a salon owner needs to manage their business, from appointments, staff, and sales to marketing and customer memberships, and that is for the partner portal alone.</p></div></section>
-<section class="sec"><h2 class="label">Strategy &amp; Discovery</h2>
-<p>To make sure the project was completed within the requested timeline, we ran a round of discovery to understand how the current app works, find its problems, and define the improvements we could propose. Based on that discovery and discussions with the client, we made two key decisions about the design process:</p>
-<p><strong>Group the modules by how much change they need.</strong> Some needed a major overhaul; others only needed a visual refresh. Sorting them early let us spend the time where it mattered.</p>
-<p><strong>Skip wireframing.</strong> The client's existing app could act as the wireframe. The risk was carrying over its structural problems, so for the modules marked for overhaul we reworked the layout directly in high fidelity.</p></section>
-<section class="sec"><h2 class="label">Existing Product Audit</h2>
-<p>The existing DaSalon app was our starting point. Auditing it revealed problems that ran through every screen. The visual look was plain and dated, and everything sat on the same level, with no hierarchy to show which data mattered most. For staff used to paper books and basic text editors, this made it harder to find what they needed.</p>
-<p>The calendar, one of DaSalon's main selling points, also lacked key features: a clear way to create appointments, comfortable time intervals, date navigation, a current time indicator, filters and search, and an appointment details preview. These findings helped us decide which modules needed a major overhaul and which only needed a visual refresh. Core modules such as the calendar, appointments, and the dashboard got a major overhaul, while the rest only needed a visual refresh.</p></section>
-<div class="block"><div class="showcase" style="--ar:1084/832">
-<img src="images/dasalon-02-1.webp" alt="DaSalon – Existing Product Audit" width="2156" height="1656" loading="lazy" style="--l:0.3690%;--t:0.4808%;--w:99.2620%;--h:99.0385%">
-</div></div>
-<section class="sec"><h2 class="label">Competitor research</h2>
-<p>I reviewed two main competitors, Fresha and Timely, to see how established salon tools handle the same work. Three things stood out.</p>
-<p>First, their features are connected. While doing one task, the user always has a shortcut to the next, so they rarely need to leave what they are doing. Second, both are easy to navigate. Third, both put strong emphasis on booking status, so it is easy to see where each appointment stands.</p>
-<p>These insights shaped our direction: keep related tasks inside one flow, keep navigation light, and make appointment status readable at a glance.</p></section>
-<section class="sec"><h2 class="label">Visual Direction</h2>
-<p>We decided on a minimalist look with colorful elements to give a friendly, easy feel. To give the product's content room to breathe, we made the main navigation collapsed by default.</p>
-<p>For the typeface, we chose Manrope for its clean, minimal look, and limited the font weights to medium and semibold so the text doesn't look too heavy or too thin.</p>
-<p>The product owner wanted to keep purple as the primary color, so we defined a set of soft colors that go with it and keep the minimalist, soft look.</p></section>
-<div class="block"><div class="showcase" style="--ar:1084/832">
-<img src="images/dasalon-03-1.webp" alt="DaSalon – Visual Direction" width="1074" height="824" loading="lazy" style="--l:0.3690%;--t:0.4808%;--w:49.4465%;--h:49.2788%">
-<img src="images/dasalon-03-2.webp" alt="DaSalon – Visual Direction" width="1074" height="824" loading="lazy" style="--l:0.3690%;--t:50.2404%;--w:49.4465%;--h:49.2788%">
-<img src="images/dasalon-03-3.webp" alt="DaSalon – Visual Direction" width="1074" height="1656" loading="lazy" style="--l:50.1845%;--t:0.4808%;--w:49.4465%;--h:99.0385%">
-</div></div>
-<section class="sec title"><h2 class="big">DaSalon partner portal</h2></section>
-<section class="sec"><h2 class="label">Improving the salon portal dashboard</h2>
-<p>The old dashboard offered limited insight: it displayed only one chart and had no date filter to narrow down the data. The new one gives salon owners a clear view of their business performance, motivates them to hit their targets, and surfaces the latest customer-related events, helping them make confident, informed decisions for their salon.</p></section>
-<div class="block"><div class="showcase" style="--ar:1084/832">
-<img src="images/dasalon-04-1.webp" alt="DaSalon – Improving the salon portal dashboard" width="1617" height="1242" loading="lazy" style="--l:0.3690%;--t:0.4808%;--w:99.2620%;--h:99.0385%">
-</div></div>
-<section class="sec"><h2 class="label">Appointment &amp; Calendar</h2>
-<p>The calendar is one of DaSalon's main selling points, but it lacked key features: a clear way to create appointments, comfortable time intervals, date navigation, a current time indicator, filters and search, and an appointment details preview. To fix this, I made it scannable at a glance. Color-coded statuses help users tell appointments apart and prioritize, while venue, staff, and status filters narrow results quickly (search lives in the main navigation). One-hour intervals reduce clutter, a time indicator shows the current time, and arrows, a Today button, and Day/Week/Month views make navigation easy. A prominent Add button makes booking obvious, and a details drawer previews appointments without leaving the calendar.</p></section>
-<div class="block"><div class="showcase" style="--ar:1084/832">
-<img src="images/dasalon-05-1.webp" alt="DaSalon – Appointment &amp; Calendar" width="2156" height="1650" loading="lazy" style="--l:0.3690%;--t:0.4808%;--w:99.2620%;--h:99.0385%">
-</div></div>
-<div class="block"><div class="showcase" style="--ar:1084/832">
-<img src="images/dasalon-06-1.webp" alt="DaSalon – Appointment &amp; Calendar" width="1074" height="1656" loading="lazy" style="--l:0.3690%;--t:0.4808%;--w:49.4465%;--h:99.0385%">
-<img src="images/dasalon-06-2.webp" alt="DaSalon – Appointment &amp; Calendar" width="1074" height="1656" loading="lazy" style="--l:50.1845%;--t:0.4808%;--w:49.4465%;--h:99.0385%">
-</div></div>
-<section class="sec"><h2 class="label">Creating a new appointment</h2>
-<p>Creating an appointment is designed to be seamless. A two-column drawer keeps everything visible, so users don't need to scroll up and down to make changes. Modals are removed, so selecting a customer or service happens within the same drawer. When a new client needs to be added, a simplified form appears inside the drawer as part of the flow, so it can be done quickly. Staff can also be assigned to each service, for customers who prefer a specific person. For returning customers, a repeat option lets users schedule recurring appointments instead of creating a new one every time.</p></section>
-<div class="block"><div class="showcase" style="--ar:1084/832">
-<img src="images/dasalon-07-1.webp" alt="DaSalon – Creating a new appointment" width="805" height="1242" loading="lazy" style="--l:0.3690%;--t:0.4808%;--w:49.4465%;--h:99.0385%">
-<img src="images/dasalon-07-2.webp" alt="DaSalon – Creating a new appointment" width="805" height="618" loading="lazy" style="--l:50.1845%;--t:0.4808%;--w:49.4465%;--h:49.2788%">
-<img src="images/dasalon-07-3.webp" alt="DaSalon – Creating a new appointment" width="805" height="618" loading="lazy" style="--l:50.1845%;--t:50.2404%;--w:49.4465%;--h:49.2788%">
-</div></div>
-<div class="block"><div class="showcase" style="--ar:1084/832">
-<img src="images/dasalon-08-1.webp" alt="DaSalon – Creating a new appointment" width="1617" height="1242" loading="lazy" style="--l:0.3690%;--t:0.4808%;--w:99.2620%;--h:99.0385%">
-</div></div>
-<section class="sec"><h2 class="label">Services and product management</h2>
-<p>The catalog is reorganized to be easier to navigate, with items grouped into category tabs. Item creation is split into steps, so users can focus on one task at a time and scroll less within the drawer. A new item details drawer shows more information about each item and tracks activity related to it.</p></section>
-<div class="block"><div class="showcase" style="--ar:1084/832">
-<img src="images/dasalon-09-1.webp" alt="DaSalon – Services and product management" width="2156" height="1656" loading="lazy" style="--l:0.3690%;--t:0.4808%;--w:99.2620%;--h:99.0385%">
-</div></div>
-<div class="block"><div class="showcase" style="--ar:1084/832">
-<img src="images/dasalon-10-1.webp" alt="DaSalon – Services and product management" width="1617" height="618" loading="lazy" style="--l:0.3690%;--t:0.4808%;--w:99.2620%;--h:49.2788%">
-<img src="images/dasalon-10-2.webp" alt="DaSalon – Services and product management" width="805" height="618" loading="lazy" style="--l:0.3690%;--t:50.2404%;--w:49.4465%;--h:49.2788%">
-<img src="images/dasalon-10-3.webp" alt="DaSalon – Services and product management" width="805" height="618" loading="lazy" style="--l:50.1845%;--t:50.2404%;--w:49.4465%;--h:49.2788%">
-</div></div>
-<section class="sec"><h2 class="label">Offer Management</h2>
-<p>DaSalon lets salon partners create gift cards and memberships and sell them to customers. To make them feel more tangible, digital card designs are introduced: DaSalon-provided templates that users choose from when creating either one. Gift cards and memberships have distinct looks so they're easy to tell apart. Both are digital-only, so customers can receive and use them instantly.</p></section>
-<div class="block"><div class="showcase" style="--ar:1084/832">
-<img src="images/dasalon-11-1.webp" alt="DaSalon – Offer Management" width="1617" height="1242" loading="lazy" style="--l:0.3690%;--t:0.4808%;--w:99.2620%;--h:99.0385%">
-</div></div>
-<div class="block"><div class="showcase" style="--ar:1084/832">
-<img src="images/dasalon-12-1.webp" alt="DaSalon – Offer Management" width="1074" height="1656" loading="lazy" style="--l:0.3690%;--t:0.4808%;--w:49.4465%;--h:99.0385%">
-<img src="images/dasalon-12-2.webp" alt="DaSalon – Offer Management" width="1074" height="1656" loading="lazy" style="--l:50.1845%;--t:0.4808%;--w:49.4465%;--h:99.0385%">
-</div></div>
-<section class="sec"><h2 class="label">Ads &amp; Marketing</h2>
-<p>The product owner requested this feature. My part was making it usable for people who have never run a campaign, which is why each service is a short guided flow.</p>
-<p>Since most users are unfamiliar with marketing tools, each service is built as a simple creator tool with steps and templates that are easy to follow. In the creative studio, for example, users select a template, upload their salon image, add details, and choose the services to display, then save to generate the poster. The other services follow the same approach, guiding users through short steps and simple forms.</p></section>
-<div class="block"><div class="showcase" style="--ar:1084/832">
-<img src="images/dasalon-13-1.webp" alt="DaSalon – Ads &amp; Marketing" width="2156" height="1656" loading="lazy" style="--l:0.3690%;--t:0.4808%;--w:99.2620%;--h:99.0385%">
-</div></div>
-<div class="block"><div class="showcase" style="--ar:1084/832">
-<img src="images/dasalon-14-1.webp" alt="DaSalon – Ads &amp; Marketing" width="2156" height="1656" loading="lazy" style="--l:0.3690%;--t:0.4808%;--w:99.2620%;--h:99.0385%">
-</div></div>
-<section class="sec title"><h2 class="big">DaSalon customer portal</h2></section>
-<section class="sec"><h2 class="label">Improving the customer portal</h2>
-<p>The customer portal is designed to make finding a salon or service effortless and friction-free. "Nearby salons" and "Offers near me" sections use the user's location to help them discover options before they start searching, and to prioritize salons that are easy to reach. A dedicated section for new salons gives them a chance to be discovered by customers and keep using DaSalon.</p>
-<p>Salons with a featured listing, which they pay for through the Marketing feature, are highlighted in a purple section to draw the user's attention. At the product owner's request, a "What's trending" section was also added, showing a gallery of photos from salons' social media to inspire customers on what to get for their next look.</p></section>
-<div class="block"><div class="showcase" style="--ar:1084/832">
-<img src="images/dasalon-15-1.webp" alt="DaSalon – Improving the customer portal" width="1078" height="828" loading="lazy" style="--l:0.3690%;--t:0.4808%;--w:99.2620%;--h:99.0385%">
-</div></div>
-<div class="block"><div class="showcase" style="--ar:1084/832">
-<img src="images/dasalon-16-1.webp" alt="DaSalon – Improving the customer portal" width="537" height="825" loading="lazy" style="--l:0.3690%;--t:0.4808%;--w:49.4465%;--h:99.0385%">
-<img src="images/dasalon-16-2.webp" alt="DaSalon – Improving the customer portal" width="537" height="410" loading="lazy" style="--l:50.1845%;--t:0.4808%;--w:49.4465%;--h:49.2788%">
-<img src="images/dasalon-16-3.webp" alt="DaSalon – Improving the customer portal" width="537" height="410" loading="lazy" style="--l:50.1845%;--t:50.2404%;--w:49.4465%;--h:49.2788%">
-</div></div>
-<div class="block"><div class="showcase" style="--ar:1084/832">
-<img src="images/dasalon-17-1.webp" alt="DaSalon – Improving the customer portal" width="2156" height="1656" loading="lazy" style="--l:0.3690%;--t:0.4808%;--w:99.2620%;--h:99.0385%">
-</div></div>
-<section class="sec"><h2 class="label">Outcome</h2>
-<p>We delivered the full scope within the four-month timeline. Deciding early which modules needed a major overhaul and which only needed a visual refresh is what made that possible.</p>
-<p>The redesign covers the partner portal, from the dashboard and calendar to offers and marketing, and the customer portal. The calendar gained the features the audit found missing, and booking an appointment now happens in a single drawer.</p>
-<p>For users with low tech literacy, we relied on familiar patterns: one drawer per task, short steps, and status shown by color.</p>
-<p>The client was happy with the result. The visual design went beyond what they expected, and on the feature side they were pleased that we both polished the existing features and added the new ones they had asked for.</p>
-<p>The product has since shipped and is live at <a href="https://www.dasalon.com/" target="_blank" rel="noopener">dasalon.com</a> for customers and <a href="https://www.dasalon.com/business" target="_blank" rel="noopener">dasalon.com/business</a> for salon owners. We were no longer in contact with the client after the project ended, so I have no usage data to share.</p></section>
-<section class="sec"><h2 class="label">Reflection</h2>
-<p>The design was never tested with salon staff, so I can't say how well it works for people with low tech literacy, which was one of the main challenges. With access, that is the first thing I would test, starting with booking an appointment on the calendar.</p></section>
+<header class="hero case-hero">
+<div class="top">
+<p class="clock"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor"/><path d="M1.8 8h12.4M8 1.8c2 2 2 10.4 0 12.4M8 1.8c-2 2-2 10.4 0 12.4" stroke="currentColor"/></svg><span data-clock>--:-- --</span><span class="sr"> in Bandung, Indonesia</span></p>
+<p class="hi"><span>Say hi</span> <a href="mailto:panjidwi1437@gmail.com">panjidwi1437@gmail.com</a></p>
+<div class="soc"><span>Social</span><p><a href="https://www.linkedin.com/in/panji-dwi-2862a9150/" target="_blank" rel="noopener">LinkedIn</a><a href="https://dribbble.com/panjidwi_" target="_blank" rel="noopener">Dribbble</a></p></div>
 </div>
+
+<h1 class="h-case">DaSalon is appointment and business management that help connect salon and customer</h1>
+<div class="meta">
+<div><p class="k">Industry</p><p>Beauty &amp; wellness</p></div>
+<div><p class="k">Company</p><p>India</p></div>
+<div><p class="k">Year</p><p>2024</p></div>
+<div><p class="k">Role</p><p>Senior Product Designer</p></div>
+<a class="btn" href="https://www.dasalon.com/" target="_blank" rel="noopener">Visit Site</a>
+</div>
+</header>
+<main>
+<div class="cover"><img src="images/dasalon-01.webp" width="1440" height="800" alt="DaSalon – main screen"></div>
+<section class="sec over">
+<div class="txt"><h2 class="h18">Project Overview</h2><p>DaSalon wanted to revamp its existing product and add new features, to improve usability and refresh its visual design. They also planned to expand with two new platforms: DaSalon Market, which helps vendors sell products to salons, and DaSalon Connect, which connects beauty talent with jobs.</p><h2 class="h18 gap">Challenge</h2><p>The product owner and lead developer wanted the redesign completed in four months. Given the number of requirements, it was a tight schedule.</p><p>The users of this app are salon workers who usually track appointments manually, in a book or a basic text editor. The product owner emphasized that every feature needs to be accessible to users with different levels of tech literacy.</p><p>DaSalon wants to cover everything a salon owner needs to manage their business, from appointments, staff, and sales to marketing and customer memberships, and that is for the partner portal alone.</p></div>
+<aside class="side"><div><p class="k">Team</p><p>1 Senior Product Designer</p><p>1 Product Designer</p></div><div><p class="k">System Type</p><p>Appointment &amp; Business Management</p></div><div><p class="k">Research Method</p><p>UX Audit</p><p>Competitor Research</p></div><div><p class="k">Ideation</p><p>Layout Exploration</p><p>Moodboarding</p></div><div><p class="k">Deliverables</p><p>Product Design</p><p>Mobile Responsive Design</p><p>Website design</p><p>Design system</p></div></aside>
+</section>
+<section class="sec">
+<h2 class="h18">Colors &amp; Typography</h2>
+<div class="band rv"><div class="stk"><img src="images/dasalon-02.webp" width="1408" height="552" alt="DaSalon colour palette" loading="lazy"><img src="images/dasalon-03.webp" width="1408" height="696" alt="DaSalon typeface specimen" loading="lazy"></div></div>
+</section>
+<section class="sec"><div class="split"><h2 class="h18">Existing app insight</h2><p>The existing DaSalon app was our starting point. Auditing it revealed problems that ran through every screen. The visual look was plain and dated, and everything sat on the same level, with no hierarchy to show which data mattered most. For staff used to paper books and basic text editors, this made it harder to find what they needed.</p></div><div class="band rv"><img src="images/dasalon-04.webp" width="1408" height="750" alt="Collage of the existing DaSalon app before the redesign" loading="lazy"></div></section><section class="sec show">
+<p class="lbl18"><b>Product Showcase</b> <b>/ Dashboard</b></p>
+<div class="lead rv"><h2 class="h-l">Dashboard gives salon owners a clear view of their business performance, helping them make confident, informed decisions for their salon.</h2></div>
+<div class="band rv"><div class="stk"><img src="images/dasalon-05.webp" width="1408" height="900" alt="DaSalon partner dashboard screen 1" loading="lazy" decoding="async"><div class="rw"><div style="flex:696 1 0"><div class="stk"><img src="images/dasalon-06.webp" width="696" height="442" alt="DaSalon partner dashboard screen 2" loading="lazy" decoding="async"><img src="images/dasalon-07.webp" width="696" height="442" alt="DaSalon partner dashboard screen 3" loading="lazy" decoding="async"></div></div><div style="flex:696 1 0"><img src="images/dasalon-08.webp" width="696" height="900" alt="DaSalon partner dashboard screen 4" loading="lazy" decoding="async"></div></div></div></div>
+</section><section class="sec show">
+<p class="lbl18"><b>Product Showcase</b> <b>/ Calendar</b></p>
+<div class="lead rv"><h2 class="h-l">A clear way to create appointments, comfortable time intervals, date navigation, a current time indicator, filters and search, and an appointment details preview.</h2></div>
+<div class="band rv"><div class="stk"><img src="images/dasalon-09.webp" width="1408" height="900" alt="DaSalon calendar screen 1" loading="lazy" decoding="async"><div class="rw"><div style="flex:696 1 0"><img src="images/dasalon-10.webp" width="696" height="900" alt="DaSalon calendar screen 2" loading="lazy" decoding="async"></div><div style="flex:696 1 0"><img src="images/dasalon-11.webp" width="696" height="900" alt="DaSalon calendar screen 3" loading="lazy" decoding="async"></div></div><img src="images/dasalon-12.webp" width="1408" height="900" alt="DaSalon calendar screen 4" loading="lazy" decoding="async"></div></div>
+</section><section class="sec show">
+<p class="lbl18"><b>Product Showcase</b> <b>/ Catalog</b></p>
+<div class="lead rv"><h2 class="h-l">The catalog is reorganized to be easier to navigate, with items grouped into category tabs. and only displayed important information on the table.</h2></div>
+<div class="band rv"><div class="stk"><img src="images/dasalon-13.webp" width="1408" height="900" alt="DaSalon catalog screen 1" loading="lazy" decoding="async"><div class="rw"><div style="flex:696 1 0"><img src="images/dasalon-14.webp" width="696" height="900" alt="DaSalon catalog screen 2" loading="lazy" decoding="async"></div><div style="flex:696 1 0"><img src="images/dasalon-15.webp" width="696" height="900" alt="DaSalon catalog screen 3" loading="lazy" decoding="async"></div></div><img src="images/dasalon-16.webp" width="1408" height="900" alt="DaSalon catalog screen 4" loading="lazy" decoding="async"></div></div>
+</section><section class="sec show">
+<p class="lbl18"><b>Product Showcase</b> <b>/ Appointment</b></p>
+<div class="lead rv"><h2 class="h-l">Creating an appointment is designed to be seamless. A two-column drawer keeps everything visible, so users don't need to scroll up and down to make changes</h2></div>
+<div class="band rv"><div class="stk"><img src="images/dasalon-17.webp" width="1367" height="875" alt="DaSalon appointment screen 1" loading="lazy" decoding="async"><div class="rw"><div style="flex:676 1 0"><img src="images/dasalon-18.webp" width="676" height="875" alt="DaSalon appointment screen 2" loading="lazy" decoding="async"></div><div style="flex:677 1 0"><img src="images/dasalon-19.webp" width="677" height="875" alt="DaSalon appointment screen 3" loading="lazy" decoding="async"></div></div><img src="images/dasalon-20.webp" width="1367" height="874" alt="DaSalon appointment screen 4" loading="lazy" decoding="async"></div></div>
+</section><section class="sec show">
+<p class="lbl18"><b>Product Showcase</b> <b>/ Staff</b></p>
+<div class="lead rv"><h2 class="h-l">Manage staff member information, shift and total working hour and staff leave request</h2></div>
+<div class="band rv"><div class="stk"><img src="images/dasalon-21.webp" width="1367" height="875" alt="DaSalon staff screen 1" loading="lazy" decoding="async"><img src="images/dasalon-22.webp" width="1367" height="874" alt="DaSalon staff screen 2" loading="lazy" decoding="async"></div></div>
+</section><section class="sec show">
+<p class="lbl18"><b>Product Showcase</b> <b>/ Offer</b></p>
+<div class="lead rv"><h2 class="h-l">DaSalon lets salon partners create gift cards and memberships and sell them to customers. To make them feel more tangible, digital card designs are introduced</h2></div>
+<div class="band rv"><div class="stk"><img src="images/dasalon-23.webp" width="1367" height="874" alt="DaSalon offer screen 1" loading="lazy" decoding="async"><img src="images/dasalon-24.webp" width="1367" height="875" alt="DaSalon offer screen 2" loading="lazy" decoding="async"><img src="images/dasalon-25.webp" width="1367" height="874" alt="DaSalon offer screen 3" loading="lazy" decoding="async"></div></div>
+</section><section class="sec show">
+<p class="lbl18"><b>Product Showcase</b> <b>/ Customer Portal</b></p>
+<div class="lead rv"><h2 class="h-l">The customer portal is designed to make finding a salon or service effortless and friction-free. "Nearby salons" and "Offers near me" sections use the user's location to help them discover options before they start searching</h2></div>
+<div class="band rv"><div class="stk"><img src="images/dasalon-26.webp" width="1367" height="1189" alt="DaSalon customer portal screen 1" loading="lazy" decoding="async"><img src="images/dasalon-27.webp" width="1367" height="1189" alt="DaSalon customer portal screen 2" loading="lazy" decoding="async"></div></div>
+</section><section class="sec show">
+<p class="lbl18"><b>Product Showcase</b> <b>/ Jobs</b></p>
+<div class="lead rv"><h2 class="h-l">Connect talent and opportunity on the beauty industry, salon that already has partner account can login and post hiring</h2></div>
+<div class="band rv"><div class="stk"><img src="images/dasalon-28.webp" width="1367" height="1321" alt="DaSalon Jobs screen 1" loading="lazy" decoding="async"><img src="images/dasalon-29.webp" width="1367" height="1321" alt="DaSalon Jobs screen 2" loading="lazy" decoding="async"></div></div>
+</section><section class="sec show">
+<p class="lbl18"><b>Product Showcase</b> <b>/ Marketplace</b></p>
+<div class="lead rv"><h2 class="h-l">Connect vendor and salon, let vendor manage inventory, order, and shipping to salon partner</h2></div>
+<div class="band rv"><div class="stk"><img src="images/dasalon-30.webp" width="1367" height="874" alt="DaSalon marketplace screen 1" loading="lazy" decoding="async"><img src="images/dasalon-31.webp" width="1367" height="874" alt="DaSalon marketplace screen 2" loading="lazy" decoding="async"><img src="images/dasalon-32.webp" width="1367" height="875" alt="DaSalon marketplace screen 3" loading="lazy" decoding="async"><img src="images/dasalon-33.webp" width="1367" height="875" alt="DaSalon marketplace screen 4" loading="lazy" decoding="async"></div></div>
+</section>
+<section class="sec out"><h2 class="h18">Outcome</h2><div class="cols"><div><p>We delivered the full scope within the four-month timeline. Deciding early which modules needed a major overhaul and which only needed a visual refresh is what made that possible.</p><p>The redesign covers the partner portal, from the dashboard and calendar to offers and marketing, and the customer portal. The calendar gained the features the audit found missing, and booking an appointment now happens in a single drawer.</p></div><div><p>The client was happy with the result. The visual design went beyond what they expected, and on the feature side they were pleased that we both polished the existing features and added the new ones they had asked for. The product has since shipped and is live at <a href="https://www.dasalon.com/" target="_blank" rel="noopener">dasalon.com</a> for customers and <a href="https://www.dasalon.com/business" target="_blank" rel="noopener">dasalon.com/business</a> for salon owners. We were no longer in contact with the client after the project ended, so I have no usage data to share.</p></div></div></section>
 </main>
-</div>
+<footer class="foot">
+<div class="about"><div><p>I'm a Senior Product Designer with 6+ years of experience designing SaaS platforms built on complex systems across multiple industries.</p><p>I manage projects end to end from research to handoff, work directly with clients to keep delivery on track and aligned with their expectations, and lead and review other designers' work to keep output consistent and high quality.</p></div></div>
+<div class="cta rv"><p class="big">Let’s work together, freelance projects, fulltime opportunities</p><a class="big mail" href="mailto:panjidwi1437@gmail.com">panjidwi1437@gmail.com</a></div>
+<div class="legal"><p>© 2026, All Rights Reserved</p><p class="avail"><i></i>Available for projects</p></div>
+</footer></div>
+<script src="script.js" defer></script>
 </body>
 </html>
