@@ -49,15 +49,6 @@
     rv.forEach(function (el) { el.classList.add('in'); });
   }
 
-  /* ---------- Sticky top bar on case pages ---------- */
-  var bar = document.querySelector('[data-bar]');
-  var hero = document.querySelector('.hero');
-  if (bar && hero) {
-    var onScroll = function () { bar.classList.toggle('show', window.scrollY > hero.offsetHeight - 60); };
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-  }
-
   /* ---------- Thumbnail loop on hover (mouse devices only) ---------- */
   if (fine && !reduce) {
     document.querySelectorAll('.work .shots').forEach(function (box) {
@@ -68,7 +59,8 @@
       card.addEventListener('mouseenter', function () {
         imgs.forEach(function (im) { im.loading = 'eager'; });
         clearInterval(timer);
-        timer = setInterval(function () { show((i + 1) % imgs.length); }, 1500);
+        show((i + 1) % imgs.length);           // switch straight away, then keep cycling
+        timer = setInterval(function () { show((i + 1) % imgs.length); }, 850);
       });
       card.addEventListener('mouseleave', function () { clearInterval(timer); show(0); });
     });
